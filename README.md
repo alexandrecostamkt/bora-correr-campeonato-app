@@ -5,9 +5,9 @@
 <h1 align="center">Bora Correr Campeonato</h1>
 
 <p align="center">
-  <b>Duas internets ligadas e tudo aberto, em um clique.</b><br>
+  <b>Uma chave para a internet e um botão para abrir tudo.</b><br>
   A versão do <a href="https://github.com/alexandrecostamkt/bora-correr-app">Bora Correr</a> para quem corre com fibra e celular juntos num roteador OpenWrt.<br>
-  Ela mostra se as duas conexões estão ativas, liga o modo corrida no roteador e abre os programas da prova.
+  Ela mostra se as duas conexões estão ativas, liga a redundância no roteador e abre os programas da prova.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/tela-principal.png" width="860" alt="Tela principal com as duas internets ativas, o modo corrida ligado e os programas abertos">
+  <img src="docs/tela-principal.png" width="860" alt="Tela principal com as duas internets ativas, a redundância ligada e os programas abertos">
 </p>
 
 ---
@@ -27,7 +27,7 @@
 
 Esta versão nasceu do pedido de um piloto que corre com duas internets, a fibra de casa e o 5G do celular, juntas num túnel dentro do roteador. A ideia é que, se uma cair no meio da prova, a outra segure a conexão.
 
-O Bora Correr Campeonato cuida da parte que fica para a hora da largada: conferir as duas conexões, mandar o tráfego da corrida pelo túnel e abrir os programas. No fim, um botão fecha os programas e desfaz a mudança no roteador.
+O Bora Correr Campeonato cuida da parte que fica para a hora da largada: conferir as duas conexões, mandar o tráfego da corrida pelo túnel e abrir os programas. A internet fica numa chave e os programas ficam nos botões, então você mexe em um sem alterar o outro.
 
 **Não tem esse roteador?** Use o [Bora Correr](https://github.com/alexandrecostamkt/bora-correr-app), que abre os seus programas do mesmo jeito e não precisa de nada disso. Os dois podem ficar no mesmo PC.
 
@@ -42,30 +42,30 @@ As luzes **Fibra** e **Celular (5G)** mostram a situação de cada conexão no r
   <img src="docs/internet-sem-celular.png" width="760" alt="Faixa com o celular inativo e a dica de conferir o cabo e a ancoragem USB">
 </p>
 
-### 🏆 Botão CAMPEONATO
-Ele liga o modo corrida, confere se o roteador aceitou e só depois abre os programas do perfil, na ordem que você montou. Assim, o iRacing já conecta pelo caminho certo.
+### 🔀 Chave da redundância
+Ela liga e desliga a redundância no roteador e mostra o estado que o próprio roteador confirmou. Os programas não abrem nem fecham com ela. Ligue antes de entrar na sessão, para o iRacing já conectar pelo caminho certo.
 
-### ⚠️ Avisa antes da largada
-Se a fibra, o celular ou o roteador estiver fora, o programa diz o que falta e pergunta se você quer continuar. A decisão é sua, e você não fica travado na hora da corrida.
+### ⚠️ Avisa antes de trocar
+Ao ligar a chave com a fibra ou o celular fora, o programa diz o que falta e pergunta se você quer continuar. Ele também avisa se o iRacing estiver aberto, porque a troca pode derrubar a conexão de quem está na pista. Para desligar, sempre pede confirmação.
 
 <p align="center"><img src="docs/aviso-celular.png" width="760" alt="Aviso de que o celular está inativo, com a opção de continuar mesmo assim"></p>
 
 ### ⏹️ Fechar tudo no fim da prova
-Um botão fecha os programas do perfil e desliga o modo corrida. Ao desligar o Windows com o modo ligado, o programa também tenta desligá-lo.
+Um botão fecha os programas do perfil. A redundância continua como estava, até você mexer na chave. Ao desligar o Windows com ela ligada, o programa tenta desligá-la.
 
 ### 🚪 Fechou a janela sem querer?
-Com o modo corrida ligado, o programa pergunta antes de sair: **Desligar e sair**, **Deixar ligado e sair** ou **Cancelar**. Um clique errado não derruba a sua conexão no meio da prova.
+Com a redundância ligada, o programa pergunta antes de sair: **Desligar e sair**, **Deixar ligada e sair** ou **Cancelar**. Um clique errado não derruba a sua conexão no meio da prova.
 
-<p align="center"><img src="docs/ao-sair.png" width="760" alt="Pergunta que aparece ao fechar a janela com o modo corrida ligado"></p>
+<p align="center"><img src="docs/ao-sair.png" width="760" alt="Pergunta que aparece ao fechar a janela com a redundância ligada"></p>
 
 ### 🔒 Senha do roteador protegida
 O Windows guarda a senha protegida, e só o seu usuário, naquele PC, consegue abrir. Depois da primeira conexão, o programa também reconhece o seu roteador: se outro aparelho responder no mesmo endereço, a senha não é enviada.
 
 ### ⬆️ Atualização automática
-O programa baixa a versão nova enquanto está aberto e instala quando você fecha. Nada é baixado com o modo corrida ligado ou com o iRacing aberto, para não gastar a internet da prova.
+O programa baixa a versão nova enquanto está aberto e instala quando você fecha. Nada é baixado com a redundância ligada ou com o iRacing aberto, para não gastar a internet da prova.
 
 ### ▶️ Tudo do Bora Correr continua aqui
-Perfis, busca de programas instalados, ordem e tempo de espera, abrir como administrador, início com o Windows, atalho na Área de Trabalho, cores e logo da equipe. O botão **BORA CORRER!** só abre os programas, sem mexer na internet, e serve para treino. A [página do Bora Correr](https://github.com/alexandrecostamkt/bora-correr-app#funcionalidades) explica cada uma dessas funções.
+Perfis, busca de programas instalados, ordem e tempo de espera, abrir como administrador, início com o Windows, atalho na Área de Trabalho, cores e logo da equipe. A [página do Bora Correr](https://github.com/alexandrecostamkt/bora-correr-app#funcionalidades) explica cada uma dessas funções.
 
 ## Instalação
 
@@ -96,16 +96,17 @@ O programa não monta a redundância. O roteador já precisa ter:
 
 1. Conecte o celular no roteador e ligue a ancoragem USB.
 2. Espere as luzes **Fibra** e **Celular (5G)** ficarem verdes.
-3. Clique em **🏆 CAMPEONATO** e confira se aparece **Modo corrida LIGADO**.
-4. Corra.
-5. No fim, clique em **Fechar tudo**.
+3. Ligue a chave e confira se aparece **Redundância LIGADA**.
+4. Clique em **BORA CORRER!** para abrir os programas.
+5. Corra.
+6. No fim, clique em **Fechar tudo** e desligue a chave.
 
 ## Faça este teste antes da primeira corrida
 
 1. Teste a conexão em **⚙ Configurações**.
 2. Tire o cabo do celular e veja a luz ficar vermelha. Conecte de novo.
-3. Clique em **🏆 CAMPEONATO** e veja se aparece **Modo corrida LIGADO**.
-4. Clique em **Fechar tudo** e veja se volta para **Modo corrida desligado**.
+3. Ligue a chave e veja se aparece **Redundância LIGADA**.
+4. Desligue a chave e veja se volta para **Redundância desligada**.
 
 ## Perguntas frequentes
 
@@ -118,11 +119,14 @@ O cabo e a ancoragem USB, que alguns celulares desligam quando o cabo é retirad
 **As luzes estão cinza. E agora?**
 O roteador não respondeu ou ainda não foi configurado. O motivo aparece logo abaixo das luzes.
 
-**O atalho da Área de Trabalho e o início com o Windows ligam o modo corrida?**
-Não. Eles só abrem os programas do perfil. Para ligar o modo corrida, use o botão **🏆 CAMPEONATO**.
+**O atalho da Área de Trabalho e o início com o Windows ligam a redundância?**
+Não. Eles só abrem os programas do perfil. A redundância liga e desliga pela chave.
 
-**Dá para desligar o modo corrida sem fechar os programas?**
-Sim. Clique em **Desligar**, ao lado de **Modo corrida LIGADO**.
+**O Fechar tudo desliga a redundância?**
+Não. Até a versão 1.1.0 ele desligava. Agora só a chave faz isso, além da pergunta ao sair e do desligamento do Windows.
+
+**A chave está apagada e não aceita clique. Por quê?**
+O roteador não respondeu ou ainda não foi configurado. O motivo aparece abaixo das luzes.
 
 **O que o programa envia pela internet?**
 Ele consulta as versões novas aqui no GitHub e, quando você clica em **Enviar feedback**, manda a sua mensagem com a versão do programa e a do Windows, pelo serviço [FormSubmit](https://formsubmit.co). Os dados do roteador ficam no seu PC.
@@ -131,7 +135,7 @@ Ele consulta as versões novas aqui no GitHub e, quando você clica em **Enviar 
 Em `%APPDATA%\BoraCorrerCampeonato`, separadas das do Bora Correr. Os perfis e os dados do roteador continuam iguais depois de cada atualização.
 
 **Como desinstalar?**
-Desligue o modo corrida, desmarque **Iniciar com o Windows** e apague o `.exe`, os atalhos que criou e a pasta `%APPDATA%\BoraCorrerCampeonato`.
+Desligue a redundância, desmarque **Iniciar com o Windows** e apague o `.exe`, os atalhos que criou e a pasta `%APPDATA%\BoraCorrerCampeonato`.
 
 ## Requisitos
 
@@ -147,5 +151,6 @@ Desenvolvido por **Alexandre Costa** ([@alexandrecostamkt](https://wa.me/5581988
 
 | Versão | O que mudou |
 |---|---|
+| **1.2.0** | Chave própria para ligar e desligar a redundância, no lugar do botão CAMPEONATO. O Fechar tudo passa a fechar só os programas. |
 | **1.1.0** | Atualização automática: o programa baixa a versão nova sozinho e instala quando é fechado. |
 | **1.0.0** | Primeira versão: luzes da fibra e do celular, botão CAMPEONATO, modo corrida no roteador e pergunta ao sair. |
